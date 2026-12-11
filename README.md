@@ -2,6 +2,6 @@
 
 The finished pages of the Sunbeam website: 232 static pages with their styles, fonts and pictures. No build step is needed to host them.
 
-All links are root-relative, so the pages expect to be served from the root of a domain.
+Live at https://sudhanshukanth.github.io/sunbeam-website/ (GitHub Pages, from the `main` branch).
 
-The address `sunbeam.example` in the pages is a placeholder until the real domain is chosen.
+Because that address sits under `/sunbeam-website/`, every link in these pages carries that prefix. When the site moves to its own domain, the pages are rebuilt with plain root links.

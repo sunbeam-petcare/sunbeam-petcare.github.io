@@ -1,2 +1,4 @@
 User-agent: *
-Disallow: /
+Allow: /
+
+Sitemap: https://sudhanshukanth.github.io/sunbeam-website/sitemap.xml
